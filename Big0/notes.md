@@ -25,4 +25,18 @@ First rule of simplyfying: Drop Constants.
 
 0(long n) is not as efficient for 0(1) but still very flat very efficient
 
-Big 0 of lists:
+Big 0 of lists.
+
+
+#Terminologies:
+
+o(n2) = loop within a loop
+
+0(n) = proportional
+
+0(logn) = Divide and Conquer
+
+o(1) = constant
+
+
+https://www.bigocheatsheet.com/

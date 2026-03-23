@@ -52,9 +52,11 @@ def add_items(n):
 """
 
 #Big0 of lists:
-
+"""
 my_list = [11,3,23,7,17]
 
 my_list.append(23)
 
 print(my_list)
+"""
+
